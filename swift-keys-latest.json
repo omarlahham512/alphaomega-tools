@@ -1,0 +1,29 @@
+{
+  "offers": [
+    {
+      "to": [
+        "3EWV-NXOI-TRXW",
+        "5VB3-TOSZ-5LDI",
+        "7EOV-UB23-AFHX",
+        "7ZYL-O5MZ-5GVW",
+        "AW3R-XAZR-5JMT",
+        "BWF4-LCH3-UEU5",
+        "EN4B-ZD3J-Y7VC",
+        "HTRK-FUID-NEMC",
+        "KTEM-LHWC-GM34",
+        "M362-AP7S-SDBS",
+        "PCR3-QALQ-CQ3I",
+        "RA2B-J5TS-GW3E",
+        "RPJE-WLXA-PTU4",
+        "SMZL-PRMY-5NNZ",
+        "TZN2-PPMZ-H5RX",
+        "WX2L-SBX6-GQHH"
+      ],
+      "label": "16 computers",
+      "version": "1.35.1",
+      "url": "https://github.com/omarlahham512/alphaomega-tools/releases/download/swift-keys-v1.35.1/SwiftKeys-Setup-1.35.1.exe",
+      "sha256": "3df6b9432e61b85cfb194e1a1133e1c06a2381457ef3e2aa533f731e9ce8e599",
+      "notes": "new 26"
+    }
+  ]
+}
