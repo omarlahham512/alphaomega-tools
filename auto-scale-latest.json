@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {
+      "to": [
+        "RA2B-J5TS-GW3E"
+      ],
+      "label": "KHALED",
+      "version": "1.0.0",
+      "url": "https://github.com/omarlahham512/alphaomega-tools/releases/download/auto-scale-v1.0.0/AutoScale-Setup-1.0.0.exe",
+      "sha256": "c58b3f7a861831e925f990f08141d736d97a3faaf630b9fb897d471bde2e6535",
+      "notes": "1.0.0"
+    }
+  ]
+}
